@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+
+body {
+    font-family: 'Crimson Text', serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #2963eb 0%, #e8ece8 50%, #F5DEB3 100%);
+    background-attachment: fixed;
+    color: #2c3e50;
+    line-height: 1.8;
+}
+
+header.profil {
+    text-align: center;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.9);
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border: 2px solid #8B4513;
+}
+
+.par {
+    font-size: 2.2rem;
+    margin: 20px 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    color: #8B4513;
+    font-weight: 600;
+}
+
+.tb {
+    border: 3px solid #8B4513;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(255, 248, 220, 0.9);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.li {
+    color: #8B4513;
+    text-decoration: none;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.li:hover {
+    color: #A0522D;
+    text-decoration: underline;
+}
+
+p::first-letter {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #8B4513;
+    float: left;
+    margin-right: 10px;
+    line-height: 1;
+}
+
+footer {
+    padding: 30px;
+    color: #2c3e50;
+    background: linear-gradient(to top, #eeedeb 0%, #edefed 100%);
+    text-align: center;
+    margin-top: 40px;
+    border-radius: 10px 10px 0 0;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.15);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav li {
+    display: inline;
+}
+
+figure {
+    text-align: center;
+    margin: 30px 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: 2px solid #8B4513;
+}
+
+article {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #8B4513;
+}
+
+h1, h2 {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+p {
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Responsivitas */
+@media (max-width: 768px) {
+    .par {
+        font-size: 1.8rem;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+    article {
+        padding: 20px;
+        margin: 10px;
+    }
+}
